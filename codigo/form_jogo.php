@@ -12,7 +12,16 @@
     ENDEREÇO
 <input type="text" name="endereco"> <br><br>
     DATA
-<input type="date" name="data"> <br><br>
+<input type="date" name="data_jogo"> <br><br>
+    TIME
+<input type="checkbox" name="time_jogo">
+<br>
+<input type="radio" name="time_jogo" value="casa"> Casa
+<br>
+<input type="radio" name="time_jogo" value="fora"> Fora
+<br><br>
+
+<input type="submit" name="SALVAR"> <br><br>    
 
 </form>
 </body>
