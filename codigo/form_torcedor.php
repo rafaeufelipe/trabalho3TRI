@@ -6,7 +6,7 @@
     <title>CADASTRE SE</title>
 </head>
 <body> 
-    <form ACTION="salvar_torcedor.php" METHOD="POST">
+    <form ACTION="salvar_torcedor.php" METHOD="POST" ENCTYPE="multipart/form-data">
     NOME
 <input type="text" name="nome"> <br><br>
     CPF
@@ -14,7 +14,12 @@
     TELEFONE
 <input type="text" name="telefone"> <br><br>
 
+  FOTO
+<input type="file" name="foto"> <br><br>
+
 <input type="submit" name="SALVAR"> <br><br>    
+
+<a href="index.php">VOLTAR</a>
 </form>
 </body>
 </html>
