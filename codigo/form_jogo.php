@@ -23,7 +23,7 @@
 
 <input type="submit" name="SALVAR"> <br><br>    
 
-<a href="index.php">VOLTAR</a>
+<a href="home.php">VOLTAR</a>
 
 </form>
 </body>

@@ -65,7 +65,7 @@
     </div>
 
     <br>
-    <a href="index.php">VOLTAR</a>
+    <a href="home.php">VOLTAR</a>
 </body>
 
 </html>
