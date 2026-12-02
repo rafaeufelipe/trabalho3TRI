@@ -30,7 +30,7 @@ if (isset($_GET['valor'])) {
 
     <form action="pesquisar_ingresso.php">
         Torcedor, CPF, estádio ou time (casa/fora): <br>
-        <input type="text" name="valor" value="<?php echo htmlspecialchars($valor); ?>">
+        <input type="text" name="valor" value="<?php echo ($valor); ?>">
         <br><br>
         <input type="submit" value="Pesquisar">
 

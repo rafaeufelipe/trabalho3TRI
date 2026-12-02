@@ -36,12 +36,12 @@ $time_jogo = $linha['time_jogo'];
 
 <h1>EDITAR JOGO</h1>
 
-<input type="hidden" name="idjogo" value="<?php echo $id; ?>">
+<input type="text" name="idjogo" value="<?php echo $id; ?>">
 
     ESTÁDIO
-<input type="text" name="estadio" value="<?php echo htmlspecialchars($estadio); ?>"> <br><br>
+<input type="text" name="estadio" value="<?php echo ($estadio); ?>"> <br><br>
     ENDEREÇO
-<input type="text" name="endereco" value="<?php echo htmlspecialchars($endereco); ?>"> <br><br>
+<input type="text" name="endereco" value="<?php echo ($endereco); ?>"> <br><br>
     DATA
 <input type="date" name="data_jogo" value="<?php echo $data_jogo; ?>"> <br><br>
     TIME

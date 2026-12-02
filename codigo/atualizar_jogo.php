@@ -17,5 +17,5 @@ mysqli_stmt_bind_param($comando, "ssssi", $estadio, $endereco, $data_jogo, $time
 mysqli_stmt_execute($comando);
 
 header("Location: listar_jogo.php");
-exit;
+
 ?>

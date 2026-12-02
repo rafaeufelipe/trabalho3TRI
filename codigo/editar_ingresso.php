@@ -34,7 +34,7 @@ $idjogo_atual = $ingresso['idjogo'];
 
 <h1>EDITAR INGRESSO</h1>
 
-<input type="hidden" name="idingresso" value="<?php echo $id; ?>">
+<input type="text" name="idingresso" value="<?php echo $id; ?>">
 
     TORCEDOR
     <select name="idtorcedor">

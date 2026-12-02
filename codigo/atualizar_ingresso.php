@@ -15,5 +15,5 @@ mysqli_stmt_bind_param($comando, "iii", $idtorcedor, $idjogo, $idingresso);
 mysqli_stmt_execute($comando);
 
 header("Location: listar_ingresso.php");
-exit;
+
 ?>

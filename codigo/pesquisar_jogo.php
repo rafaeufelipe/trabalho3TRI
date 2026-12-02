@@ -30,7 +30,7 @@ if (isset($_GET['valor'])) {
 
     <form action="pesquisar_jogo.php">
         Estádio, endereço, time (casa/fora) ou data: <br>
-        <input type="text" name="valor" value="<?php echo htmlspecialchars($valor); ?>">
+        <input type="text" name="valor" value="<?php echo ($valor); ?>">
         <br><br>
         <input type="submit" value="Pesquisar">
 

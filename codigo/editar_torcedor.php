@@ -36,14 +36,14 @@ $foto = $linha['foto'];
 
 <h1>EDITAR TORCEDOR</h1>
 
-<input type="hidden" name="idtorcedor" value="<?php echo $id; ?>">
+<input type="text" name="idtorcedor" value="<?php echo $id; ?>">
 
     NOME
-<input type="text" name="nome" value="<?php echo htmlspecialchars($nome); ?>"> <br><br>
+<input type="text" name="nome" value="<?php echo($nome); ?>"> <br><br>
     CPF
-<input type="text" name="cpf" value="<?php echo htmlspecialchars($cpf); ?>"> <br><br>
+<input type="text" name="cpf" value="<?php echo ($cpf); ?>"> <br><br>
     TELEFONE
-<input type="text" name="telefone" value="<?php echo htmlspecialchars($telefone); ?>"> <br><br>
+<input type="text" name="telefone" value="<?php echo ($telefone); ?>"> <br><br>
     NOVA SENHA (deixe em branco para manter a atual)
 <input type="password" name="senha"> <br><br>
     FOTO ATUAL

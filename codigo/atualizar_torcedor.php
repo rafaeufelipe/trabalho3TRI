@@ -50,5 +50,5 @@ if ($senha != "") {
 mysqli_stmt_execute($comando);
 
 header("Location: listar_torcedor.php");
-exit;
+
 ?>

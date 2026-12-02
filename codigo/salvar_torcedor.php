@@ -26,5 +26,5 @@ mysqli_stmt_bind_param($comando, "sssss", $nome, $cpf, $telefone, $novo_nome, $s
 mysqli_stmt_execute($comando);
 
 header("Location: index.php");
-exit;
+
 ?>

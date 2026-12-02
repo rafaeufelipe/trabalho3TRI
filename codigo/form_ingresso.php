@@ -59,6 +59,8 @@ require_once "verificar_sessao.php";
 
 <input type="submit" name="SALVAR"> <br><br>
 
+<a href="home.php">VOLTAR</a>
+
 </form>
 </body>
 </html>
