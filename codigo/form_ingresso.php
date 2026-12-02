@@ -1,3 +1,6 @@
+<?php
+require_once "verificar_sessao.php";
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,7 +34,7 @@
         }
         ?>
         </select> <br><br>
-    TIME
+    JOGO
     <select name="idjogo">
         <?php
         require_once "conexao.php";
@@ -46,15 +49,15 @@
 
         while ($linha = mysqli_fetch_array($resultado)) {
             $id = $linha['idjogo'];
-            $time_jogo = $linha['time_jogo'];
+            $estadio = $linha['estadio'];
+            $data_jogo = $linha['data_jogo'];
 
-            echo "<option value='$id'>$time_jogo</option>";
+            echo "<option value='$id'>$estadio - $data_jogo</option>";
         }
         ?>
         </select> <br><br>
-<input type="submit" name="SALVAR"> <br><br>   
 
-<a href="home.php">VOLTAR</a>
+<input type="submit" name="SALVAR"> <br><br>
 
 </form>
 </body>

@@ -1,7 +1,5 @@
 
 Todo cadastro deve oferecer uma opção para edição dos registros já cadastrados;
 Deve possuir opções de pesquisa de registros;
-Deve usar SESSION para controlar o acesso ao sistema (via login/senha);
 Todo o projeto deve ser estilizado com CSS (Bootstrap, por exemplo);
-O repositório deve conter o SQL capaz de criar o banco de dados;
-O repositório deve conter o SQL capaz de inserir alguns registros em todas as tabelas;
+
