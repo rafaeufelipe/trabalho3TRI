@@ -1,0 +1,66 @@
+/* Cores do projeto (mesma paleta dos exemplos) */
+:root {
+    --bs-primary: #800020;
+    --bs-primary-rgb: 128, 0, 32;
+    --bs-link-color: #800020;
+    --bs-link-hover-color: #D45060;
+}
+
+body {
+    background: #F9E6A8;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-guinda {
+    background: #800020;
+}
+
+.titulo {
+    color: #800020;
+    font-weight: bold;
+}
+
+.card {
+    border: 1px solid #800020;
+    border-radius: 12px;
+}
+
+.btn-primary {
+    --bs-btn-bg: #800020;
+    --bs-btn-border-color: #800020;
+    --bs-btn-hover-bg: #D45060;
+    --bs-btn-hover-border-color: #D45060;
+    --bs-btn-active-bg: #D45060;
+    --bs-btn-active-border-color: #D45060;
+    --bs-btn-disabled-bg: #800020;
+    --bs-btn-disabled-border-color: #800020;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #800020;
+    --bs-btn-border-color: #800020;
+    --bs-btn-hover-bg: #800020;
+    --bs-btn-hover-border-color: #800020;
+    --bs-btn-active-bg: #800020;
+    --bs-btn-active-border-color: #800020;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #D45060;
+    box-shadow: 0 0 0 0.25rem rgba(212, 80, 96, 0.25);
+}
+
+.foto-mini {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.foto-perfil {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+}

@@ -1,4 +1,7 @@
 <?php
+require_once "verificar_sessao.php";
+?>
+<?php
 require_once "conexao.php";
 
 $idtorcedor = $_POST['idtorcedor'];
@@ -10,5 +13,5 @@ $comando = mysqli_prepare($conexao, $sql);
 mysqli_stmt_bind_param($comando, "ii", $idtorcedor, $idjogo);
 mysqli_stmt_execute($comando);
 
-header("Location: form_ingresso.php");
+header("Location: listar_ingresso.php");
 ?>

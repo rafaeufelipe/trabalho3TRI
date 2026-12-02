@@ -14,7 +14,7 @@ $resultado = mysqli_stmt_get_result($comando);
 
 $torcedor = mysqli_fetch_array($resultado);
 
-
+// a senha foi salva com password_hash, então se compara com password_verify
 if ($torcedor && password_verify($senha, $torcedor['senha'])) {
     session_start();
     $_SESSION['idtorcedor'] = $torcedor['idtorcedor'];
@@ -23,7 +23,7 @@ if ($torcedor && password_verify($senha, $torcedor['senha'])) {
 
     header("Location: home.php");
 } else {
-    header("Location: index.php");
+    header("Location: index.php?erro=1");
 }
-
+exit;
 ?>
