@@ -17,6 +17,9 @@
   FOTO
 <input type="file" name="foto"> <br><br>
 
+SENHA
+<input type="text" name="senha"> <br><br>
+
 <input type="submit" name="SALVAR"> <br><br>    
 
 <a href="home.php">VOLTAR</a>
