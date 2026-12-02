@@ -6,7 +6,7 @@
             <li class="nav-item"><a class="nav-link" href="listar_torcedor.php">Torcedores</a></li>
             <li class="nav-item"><a class="nav-link" href="listar_ingresso.php">Ingressos</a></li>
         </ul>
-        <span class="navbar-text me-3"><?php echo htmlspecialchars($_SESSION['nome']); ?></span>
+        <span class="navbar-text me-3"><?php echo ($_SESSION['nome']); ?></span>
         <a class="btn btn-sm btn-light" href="deslogar.php">Sair</a>
     </div>
 </nav>

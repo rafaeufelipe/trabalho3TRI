@@ -41,19 +41,19 @@ $foto = $linha['foto'];
                     <h2 class="titulo mb-4">Editar torcedor</h2>
 
                     <form action="atualizar_torcedor.php" method="POST" enctype="multipart/form-data">
-                        <input type="hidden" name="idtorcedor" value="<?php echo $id; ?>">
+                        <input type="text" name="idtorcedor" value="<?php echo $id; ?>">
 
                         <div class="mb-3">
                             <label class="form-label">Nome</label>
-                            <input type="text" name="nome" class="form-control" value="<?php echo htmlspecialchars($nome); ?>" required>
+                            <input type="text" name="nome" class="form-control" value="<?php echo ($nome); ?>" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label">CPF</label>
-                            <input type="text" name="cpf" class="form-control" value="<?php echo htmlspecialchars($cpf); ?>" required>
+                            <input type="text" name="cpf" class="form-control" value="<?php echo ($cpf); ?>" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label">Telefone</label>
-                            <input type="text" name="telefone" class="form-control" value="<?php echo htmlspecialchars($telefone); ?>" required>
+                            <input type="text" name="telefone" class="form-control" value="<?php echo ($telefone); ?>" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label">Nova senha</label>
@@ -63,7 +63,7 @@ $foto = $linha['foto'];
                         <div class="mb-3">
                             <label class="form-label d-block">Foto atual</label>
                             <?php if ($foto != "") { ?>
-                                <img src="imagem_torcedor/<?php echo htmlspecialchars($foto); ?>" class="foto-perfil mb-2">
+                                <img src="imagem_torcedor/<?php echo ($foto); ?>" class="foto-perfil mb-2">
                             <?php } else { ?>
                                 <p class="text-muted">Sem foto.</p>
                             <?php } ?>

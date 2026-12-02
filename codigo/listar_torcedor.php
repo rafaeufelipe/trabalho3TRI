@@ -44,12 +44,12 @@ $resultado = mysqli_stmt_get_result($comando);
                         <tr>
                             <td>
                                 <?php if ($linha['foto'] != "") { ?>
-                                    <img src="imagem_torcedor/<?php echo htmlspecialchars($linha['foto']); ?>" class="foto-mini">
+                                    <img src="imagem_torcedor/<?php echo ($linha['foto']); ?>" class="foto-mini">
                                 <?php } ?>
                             </td>
-                            <td><?php echo htmlspecialchars($linha['nome']); ?></td>
-                            <td><?php echo htmlspecialchars($linha['cpf']); ?></td>
-                            <td><?php echo htmlspecialchars($linha['telefone']); ?></td>
+                            <td><?php echo ($linha['nome']); ?></td>
+                            <td><?php echo ($linha['cpf']); ?></td>
+                            <td><?php echo ($linha['telefone']); ?></td>
                             <td class="text-end">
                                 <a href="editar_torcedor.php?id=<?php echo $linha['idtorcedor']; ?>" class="btn btn-sm btn-warning">Editar</a>
                             </td>

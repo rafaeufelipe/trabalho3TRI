@@ -3,7 +3,7 @@ session_start();
 // se já estiver logado, vai direto para o menu
 if (isset($_SESSION['idtorcedor'])) {
     header("Location: home.php");
-    exit;
+ 
 }
 ?>
 <!DOCTYPE html>

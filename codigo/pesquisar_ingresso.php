@@ -24,7 +24,7 @@ if (isset($_GET['valor'])) {
     <form action="pesquisar_ingresso.php" class="mb-4">
         <label class="form-label">Torcedor, CPF, estádio ou time (casa/fora)</label>
         <div class="input-group">
-            <input type="text" name="valor" class="form-control" value="<?php echo htmlspecialchars($valor); ?>">
+            <input type="text" name="valor" class="form-control" value="<?php echo ($valor); ?>">
             <input type="submit" value="Pesquisar" class="btn btn-primary">
             <a href="listar_ingresso.php" class="btn btn-outline-secondary">Voltar</a>
         </div>
@@ -68,11 +68,11 @@ if (isset($_GET['valor'])) {
                             <?php while ($linha = mysqli_fetch_array($resultados)) { ?>
                                 <tr>
                                     <td><?php echo $linha['idingresso']; ?></td>
-                                    <td><?php echo htmlspecialchars($linha['nome']); ?></td>
-                                    <td><?php echo htmlspecialchars($linha['cpf']); ?></td>
-                                    <td><?php echo htmlspecialchars($linha['estadio']); ?></td>
+                                    <td><?php echo ($linha['nome']); ?></td>
+                                    <td><?php echo ($linha['cpf']); ?></td>
+                                    <td><?php echo ($linha['estadio']); ?></td>
                                     <td><?php echo date('d/m/Y', strtotime($linha['data_jogo'])); ?></td>
-                                    <td><?php echo htmlspecialchars($linha['time_jogo']); ?></td>
+                                    <td><?php echo ($linha['time_jogo']); ?></td>
                                     <td class="text-end"><a href="editar_ingresso.php?id=<?php echo $linha['idingresso']; ?>" class="btn btn-sm btn-warning">Editar</a></td>
                                 </tr>
                             <?php } ?>

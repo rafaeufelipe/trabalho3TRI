@@ -39,7 +39,7 @@ $idjogo_atual = $ingresso['idjogo'];
                     <h2 class="titulo mb-4">Editar ingresso</h2>
 
                     <form action="atualizar_ingresso.php" method="POST">
-                        <input type="hidden" name="idingresso" value="<?php echo $id; ?>">
+                        <input type="text" name="idingresso" value="<?php echo $id; ?>">
 
                         <div class="mb-3">
                             <label class="form-label">Torcedor</label>
@@ -53,7 +53,7 @@ $idjogo_atual = $ingresso['idjogo'];
 
                                 while ($linha = mysqli_fetch_array($resultado)) {
                                     $idtorcedor = $linha['idtorcedor'];
-                                    $nome = htmlspecialchars($linha['nome']);
+                                    $nome =($linha['nome']);
 
                                     $selecionado = "";
                                     if ($idtorcedor == $idtorcedor_atual) {
@@ -77,7 +77,7 @@ $idjogo_atual = $ingresso['idjogo'];
 
                                 while ($linha = mysqli_fetch_array($resultado)) {
                                     $idjogo = $linha['idjogo'];
-                                    $estadio = htmlspecialchars($linha['estadio']);
+                                    $estadio = ($linha['estadio']);
                                     $data_jogo = date('d/m/Y', strtotime($linha['data_jogo']));
 
                                     $selecionado = "";

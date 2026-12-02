@@ -45,10 +45,10 @@ $resultado = mysqli_stmt_get_result($comando);
                 <tbody>
                     <?php while ($linha = mysqli_fetch_array($resultado)) { ?>
                         <tr>
-                            <td><?php echo htmlspecialchars($linha['estadio']); ?></td>
-                            <td><?php echo htmlspecialchars($linha['endereco']); ?></td>
+                            <td><?php echo ($linha['estadio']); ?></td>
+                            <td><?php echo ($linha['endereco']); ?></td>
                             <td><?php echo date('d/m/Y', strtotime($linha['data_jogo'])); ?></td>
-                            <td><?php echo htmlspecialchars($linha['time_jogo']); ?></td>
+                            <td><?php echo ($linha['time_jogo']); ?></td>
                             <td class="text-end">
                                 <a href="editar_jogo.php?id=<?php echo $linha['idjogo']; ?>" class="btn btn-sm btn-warning">Editar</a>
                             </td>

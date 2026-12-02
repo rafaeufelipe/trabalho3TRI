@@ -13,7 +13,7 @@ require_once "verificar_sessao.php";
 <body>
 <?php require_once "menu.php"; ?>
 <div class="container">
-    <h2 class="titulo mb-4">Olá, <?php echo htmlspecialchars($_SESSION['nome']); ?>!</h2>
+    <h2 class="titulo mb-4">Olá, <?php echo ($_SESSION['nome']); ?>!</h2>
 
     <div class="row g-4">
         <div class="col-md-4">

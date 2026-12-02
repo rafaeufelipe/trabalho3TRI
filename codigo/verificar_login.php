@@ -25,5 +25,4 @@ if ($torcedor && password_verify($senha, $torcedor['senha'])) {
 } else {
     header("Location: index.php?erro=1");
 }
-exit;
 ?>

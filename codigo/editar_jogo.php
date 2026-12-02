@@ -41,15 +41,15 @@ $time_jogo = $linha['time_jogo'];
                     <h2 class="titulo mb-4">Editar jogo</h2>
 
                     <form action="atualizar_jogo.php" method="POST">
-                        <input type="hidden" name="idjogo" value="<?php echo $id; ?>">
+                        <input type="text" name="idjogo" value="<?php echo $id; ?>">
 
                         <div class="mb-3">
                             <label class="form-label">Estádio</label>
-                            <input type="text" name="estadio" class="form-control" value="<?php echo htmlspecialchars($estadio); ?>" required>
+                            <input type="text" name="estadio" class="form-control" value="<?php echo ($estadio); ?>" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label">Endereço</label>
-                            <input type="text" name="endereco" class="form-control" value="<?php echo htmlspecialchars($endereco); ?>" required>
+                            <input type="text" name="endereco" class="form-control" value="<?php echo ($endereco); ?>" required>
                         </div>
                         <div class="mb-3">
                             <label class="form-label">Data</label>

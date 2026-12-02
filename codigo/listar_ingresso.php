@@ -56,18 +56,18 @@ $resultado = mysqli_stmt_get_result($comando);
                             <td><?php echo $linha['idingresso']; ?></td>
                             <td>
                                 <?php if ($linha['foto'] != "") { ?>
-                                    <img src="imagem_torcedor/<?php echo htmlspecialchars($linha['foto']); ?>" class="foto-mini me-2">
+                                    <img src="imagem_torcedor/<?php echo ($linha['foto']); ?>" class="foto-mini me-2">
                                 <?php } ?>
-                                <?php echo htmlspecialchars($linha['nome']); ?>
+                                <?php echo ($linha['nome']); ?>
                             </td>
-                            <td><?php echo htmlspecialchars($linha['cpf']); ?></td>
-                            <td><?php echo htmlspecialchars($linha['telefone']); ?></td>
+                            <td><?php echo ($linha['cpf']); ?></td>
+                            <td><?php echo ($linha['telefone']); ?></td>
                             <td>
-                                <?php echo htmlspecialchars($linha['estadio']); ?><br>
-                                <small class="text-muted"><?php echo htmlspecialchars($linha['endereco']); ?></small>
+                                <?php echo ($linha['estadio']); ?><br>
+                                <small class="text-muted"><?php echo ($linha['endereco']); ?></small>
                             </td>
                             <td><?php echo date('d/m/Y', strtotime($linha['data_jogo'])); ?></td>
-                            <td><?php echo htmlspecialchars($linha['time_jogo']); ?></td>
+                            <td><?php echo ($linha['time_jogo']); ?></td>
                             <td class="text-end">
                                 <a href="editar_ingresso.php?id=<?php echo $linha['idingresso']; ?>" class="btn btn-sm btn-warning">Editar</a>
                             </td>

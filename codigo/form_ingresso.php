@@ -33,7 +33,7 @@ require_once "conexao.php";
 
                                 while ($linha = mysqli_fetch_array($resultado)) {
                                     $id = $linha['idtorcedor'];
-                                    $nome = htmlspecialchars($linha['nome']);
+                                    $nome = ($linha['nome']);
 
                                     echo "<option value='$id'>$nome</option>";
                                 }
@@ -52,7 +52,7 @@ require_once "conexao.php";
 
                                 while ($linha = mysqli_fetch_array($resultado)) {
                                     $id = $linha['idjogo'];
-                                    $estadio = htmlspecialchars($linha['estadio']);
+                                    $estadio = ($linha['estadio']);
                                     $data_jogo = date('d/m/Y', strtotime($linha['data_jogo']));
 
                                     echo "<option value='$id'>$estadio - $data_jogo</option>";
